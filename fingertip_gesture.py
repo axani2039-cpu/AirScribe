@@ -56,7 +56,7 @@ def get_fingertip(mask, min_contour_area=3000):
     cv2.drawContours(hull_mask, [hull], -1, 255, cv2.FILLED)
     convex_difference = cv2.subtract(hull_mask, hand_only)
     outside_hull = cv2.bitwise_not(hull_mask)
-    depth_map = cv2.distanceTransform(outside_hull, cv2.DIST_L2, 5)
+    depth_map = cv2.distanceTransform(hull_mask, cv2.DIST_L2, 5)
     _, gap_labels = cv2.connectedComponents(convex_difference, connectivity=8)
 
     height, width = mask.shape

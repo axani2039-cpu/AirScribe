@@ -37,7 +37,7 @@ python -m streamlit run app.py --server.address localhost
 2. Turn on **Start camera** and keep your hand out of the green box during the countdown (the background is saved).
 3. Draw with one finger, then show three fingers to predict.
 
-The **Predict now**, **Clear canvas** and **Save background** buttons are also available.
+Use the **Save background** button if the lighting or the camera position changes.
 
 ## Training
 
